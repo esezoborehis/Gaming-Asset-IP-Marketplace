@@ -266,7 +266,6 @@
       error-seller-transfer err-payment-failed)))
 
 ;; Admin Functions
-
 ;; Update marketplace fee (only contract owner)
 (define-public (set-marketplace-fee (new-fee uint))
   (begin
