@@ -135,7 +135,6 @@
   (ok (var-get marketplace-fee)))
 
 ;; Public Functions
-
 ;; Mint a new gaming asset IP token
 (define-public (mint (recipient principal) (title (string-ascii 64)) 
                     (description (string-ascii 256)) (asset-type (string-ascii 32))
