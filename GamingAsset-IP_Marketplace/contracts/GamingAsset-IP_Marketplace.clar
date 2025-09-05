@@ -284,7 +284,6 @@
         (merge listing { active: false }))
       (print { event: "emergency-delist", token-id: token-id })
       (ok true))))
-
 ;; Get contract stats
 (define-read-only (get-contract-stats)
   (ok {
