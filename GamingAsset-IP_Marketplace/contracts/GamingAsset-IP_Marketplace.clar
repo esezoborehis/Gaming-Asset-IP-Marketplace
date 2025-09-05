@@ -216,7 +216,6 @@
     
     (print { event: "unlisted", token-id: token-id, seller: tx-sender })
     (ok true)))
-
 ;; Helper function for STX transfers
 (define-private (execute-stx-transfer (amount uint) (sender principal) (recipient principal))
   (stx-transfer? amount sender recipient))
