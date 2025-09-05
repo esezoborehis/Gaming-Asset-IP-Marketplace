@@ -189,7 +189,6 @@
       { approved: approved })
     (print { event: "approval-for-all", owner: tx-sender, operator: operator, approved: approved })
     (ok true)))
-
 ;; List token for sale
 (define-public (list-for-sale (token-id uint) (price uint))
   (let ((token-data (unwrap! (map-get? tokens { token-id: token-id }) err-token-not-found))
