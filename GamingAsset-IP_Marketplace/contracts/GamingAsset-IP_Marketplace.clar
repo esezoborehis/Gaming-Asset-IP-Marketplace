@@ -166,7 +166,6 @@
     
     (print { event: "mint", token-id: token-id, recipient: recipient, creator: tx-sender })
     (ok token-id)))
-
 ;; Transfer token
 (define-public (transfer (token-id uint) (sender principal) (recipient principal))
   (begin
