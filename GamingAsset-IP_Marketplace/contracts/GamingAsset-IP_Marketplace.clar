@@ -206,7 +206,6 @@
     
     (print { event: "listed", token-id: token-id, seller: tx-sender, price: price })
     (ok true)))
-
 ;; Remove listing
 (define-public (unlist (token-id uint))
   (let ((listing (unwrap! (map-get? listings { token-id: token-id }) err-listing-not-found)))
