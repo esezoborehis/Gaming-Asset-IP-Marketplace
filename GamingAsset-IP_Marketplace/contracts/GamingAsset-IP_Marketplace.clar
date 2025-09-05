@@ -182,7 +182,6 @@
       { approved: spender })
     (print { event: "approval", owner: owner, approved: spender, token-id: token-id })
     (ok true)))
-
 ;; Set approval for all tokens
 (define-public (set-approval-for-all (operator principal) (approved bool))
   (begin
