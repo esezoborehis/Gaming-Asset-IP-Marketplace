@@ -173,7 +173,6 @@
     (try! (transfer-token token-id sender recipient))
     (print { event: "transfer", token-id: token-id, sender: sender, recipient: recipient })
     (ok true)))
-
 ;; Approve another user to transfer a specific token
 (define-public (approve (spender principal) (token-id uint))
   (let ((owner (unwrap! (get-owner token-id) err-token-not-found)))
